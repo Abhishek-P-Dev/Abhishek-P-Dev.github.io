@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhishek P | DevOps Engineer</title>
+<meta name="description" content="Portfolio of Abhishek P, DevOps Engineer: AWS, Terraform, Jenkins, Docker and Linux.">
+<style>
+:root{--bg:#0f172a;--panel:#1e293b;--line:#334155;--text:#e2e8f0;--muted:#94a3b8;--cyan:#22d3ee;--green:#34d399;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--cyan)}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.wrap{max-width:960px;margin:auto;padding:0 1.25rem}
+nav{position:sticky;top:0;z-index:5;background:rgba(15,23,42,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;padding-top:.8rem;padding-bottom:.8rem;font-family:var(--mono);font-size:.85rem}
+nav b{color:var(--green)}
+nav div{display:flex;flex-wrap:wrap;gap:1rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--cyan)}
+header{padding:5rem 0 3rem}
+.prompt{font-family:var(--mono);color:var(--green)}
+h1{font-size:clamp(2.6rem,9vw,4.8rem);line-height:1.1;margin:.5rem 0}
+.role{font:600 1.3rem var(--mono);color:var(--cyan)}
+.role::after{content:"▍";color:var(--green);animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+header p.lead{max-width:65ch;color:var(--muted);margin:1.25rem 0 1.75rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{font:600 .9rem var(--mono);padding:.7rem 1.2rem;border:1px solid var(--cyan);border-radius:8px;text-decoration:none}
+.btn.main{background:var(--cyan);color:var(--bg)}
+.pipe{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:3rem;font:.8rem var(--mono)}
+.pipe li{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:.35rem .7rem}
+.pipe li::before{content:"✓ ";color:var(--green)}
+section{padding:3.5rem 0 0}
+h2{font:700 1.5rem var(--mono);margin-bottom:1.75rem}
+h2::before{content:"$ ";color:var(--green)}
+h3{font-size:1.1rem;line-height:1.35;margin-bottom:.6rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card,.node{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.25rem}
+.card:hover,.node:hover{border-color:var(--cyan)}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.tags li{font:.75rem var(--mono);color:var(--cyan);background:var(--bg);border-radius:5px;padding:.2rem .5rem}
+.points{padding-left:1.1rem;margin-top:.9rem}
+.points li::marker{color:var(--green)}
+.meta{font:.8rem var(--mono);color:var(--green);margin-bottom:.35rem}
+.timeline{list-style:none;position:relative;padding-left:2rem;display:grid;gap:1.5rem}
+.timeline::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:linear-gradient(var(--cyan),var(--green))}
+.node{position:relative}
+.node::before{content:"";position:absolute;left:-2rem;top:1.45rem;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--cyan);margin-left:-1px}
+.node:nth-child(even)::before{border-color:var(--green)}
+.score{font-family:var(--mono);color:var(--cyan);margin-top:.4rem}
+code{font-family:var(--mono);color:var(--green)}
+footer{margin-top:4rem;border-top:1px solid var(--line);padding:3rem 0;overflow-wrap:anywhere}
+footer p{margin-bottom:.4rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.role::after{animation:none}}
+.role{min-height:2.2em}
+.anim::before{transform:scaleY(0);transform-origin:top;transition:transform 1.6s ease}
+.anim.draw::before{transform:scaleY(1)}
+.anim .node{opacity:0;transform:translateX(48px);transition:opacity .7s ease,transform .7s ease,border-color .2s}
+.anim .node::before{transform:scale(0);transition:transform .4s ease .45s}
+.anim .node.show{opacity:1;transform:none}
+.anim .node.show::before{transform:scale(1);animation:pulse 2s ease-out 1s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,211,238,.6)}100%{box-shadow:0 0 0 12px rgba(34,211,238,0)}}
+#projects,#education{overflow-x:clip}
+.anim .node.show.hover{transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry));transition:transform .1s linear,border-color .2s;background:radial-gradient(260px circle at var(--x) var(--y),rgba(34,211,238,.16),transparent 70%),var(--panel)}
+@media (prefers-reduced-motion:reduce){.anim .node.show::before{animation:none}.anim::before,.anim .node,.anim .node::before{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>~/abhishek</b><div><a href="#experience">experience</a><a href="#skills">skills</a><a href="#projects">projects</a><a href="#education">education</a><a href="#contact">contact</a></div></div></nav>
+<main class="wrap">
+<header>
+<p class="prompt">$ whoami</p>
+<h1>Abhishek P</h1>
+<p class="role" aria-label="DevOps Engineer and Cloud Engineer"><span id="typed" aria-hidden="true">DevOps Engineer</span></p>
+<p class="lead">MCA graduate with hands-on training in AWS, Linux, Terraform, Ansible, Jenkins, GitHub Actions and Docker. I built an end-to-end Jenkins pipeline that tests, scans, containerizes and deploys an application, with quality and security gates, health checks and automatic rollback. Comfortable with VPC networking, log-based troubleshooting and Bash and Python automation.</p>
+<div class="btns"><a class="btn main" href="#projects">View projects</a><a class="btn" href="https://www.linkedin.com/in/abhishek-p-7a9922372" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="mailto:abhishekp4220@gmail.com">Email me</a><a class="btn" href="Abhishek_P_Resume.pdf" download>Resume</a></div>
+<ul class="pipe" aria-label="Pipeline stages"><li>checkout</li><li>lint &amp; test</li><li>quality gate</li><li>scan</li><li>build</li><li>push</li><li>deploy</li></ul>
+</header>
+<section id="experience"><h2>experience</h2><article class="card"><p class="meta">Jun 2026 – Present</p><h3>Cloud &amp; DevOps Trainee · CloudProClasses</h3><ul class="points"><li>Administer Linux systems and automate administration tasks with Python and Bash; manage code with Git and GitHub using branching strategies</li><li>Design AWS environments with VPC, EC2, Auto Scaling, load balancing, Route 53, IAM and CloudWatch</li><li>Provision infrastructure with Terraform and CloudFormation and automate server configuration with Ansible</li><li>Build CI/CD pipelines with Jenkins and GitHub Actions, adding SonarQube quality gates and Trivy security scans</li><li>Configure Nginx for reverse proxy, load balancing and application traffic management</li><li>Containerize applications with Docker and Docker Compose, using multi-stage builds, volumes, health checks and image scanning</li></ul></article></section>
+<section id="skills"><h2>skills</h2><div class="grid"><article class="card"><h3>Cloud (AWS)</h3><ul class="tags"><li>VPC</li><li>Public/Private Subnets</li><li>Route Tables</li><li>Internet Gateway</li><li>NAT Gateway</li><li>EC2</li><li>Auto Scaling Groups</li><li>Application Load Balancer</li><li>Route 53</li><li>CloudFront</li><li>Origin Access Control</li><li>S3</li><li>RDS</li><li>DynamoDB</li><li>Secrets Manager</li><li>IAM</li><li>CloudWatch</li><li>CloudTrail</li><li>AWS Config</li><li>Lambda</li><li>API Gateway</li><li>SQS</li><li>SNS</li></ul></article><article class="card"><h3>Infrastructure as Code</h3><ul class="tags"><li>Terraform</li><li>CloudFormation</li><li>Ansible</li></ul></article><article class="card"><h3>Containers</h3><ul class="tags"><li>Docker</li><li>Docker Compose</li><li>Docker Hub</li><li>Kubernetes basics</li></ul></article><article class="card"><h3>CI/CD</h3><ul class="tags"><li>Jenkins</li><li>GitHub Actions</li><li>CI/CD Pipelines</li></ul></article><article class="card"><h3>DevSecOps and Monitoring</h3><ul class="tags"><li>SonarQube</li><li>Trivy</li><li>Prometheus</li><li>Grafana</li><li>Alertmanager</li></ul></article><article class="card"><h3>Version Control</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>GitFlow</li><li>GitHub Flow</li><li>Trunk-Based Development</li><li>Rebase</li><li>Merge</li><li>Squash</li><li>Cherry-pick</li><li>Stash</li><li>Conflict Resolution</li></ul></article><article class="card"><h3>Linux and Scripting</h3><ul class="tags"><li>Linux Administration</li><li>Python</li><li>Bash/Shell</li><li>Cron</li><li>Log Rotation</li><li>Log Analysis</li><li>Process and System Monitoring</li><li>Disk and Memory Monitoring</li><li>Permissions and Access Management</li></ul></article><article class="card"><h3>Networking</h3><ul class="tags"><li>TCP/IP</li><li>HTTP/HTTPS</li><li>DNS</li><li>CIDR</li><li>Subnetting</li><li>Routing</li><li>Security Groups</li></ul></article><article class="card"><h3>Web and Architecture</h3><ul class="tags"><li>Nginx</li><li>Flask</li><li>Gunicorn</li><li>Three-Tier Architecture</li><li>Path-Based Routing</li><li>Edge Caching</li></ul></article><article class="card"><h3>Security</h3><ul class="tags"><li>Firewalls</li><li>TLS</li><li>Secrets Management</li><li>Access Control</li></ul></article><article class="card"><h3>Troubleshooting</h3><ul class="tags"><li>Connectivity Troubleshooting</li><li>Root Cause Analysis</li><li>Incident Resolution</li></ul></article></div></section>
+<section id="projects"><h2>projects</h2><ol class="timeline" id="ptl"><li class="node"><p class="meta">project 01</p><h3>Jenkins End-to-End CI/CD Pipeline</h3><ul class="tags"><li>Jenkins</li><li>GitHub</li><li>SonarQube</li><li>Trivy</li><li>Docker</li><li>Docker Hub</li><li>Docker Compose</li><li>Prometheus</li><li>Grafana</li></ul><ul class="points"><li>Built a pipeline triggered by GitHub webhooks that runs checkout, ESLint and Jest tests, image build, push and deployment</li><li>Added SonarQube quality gates and Trivy scans of dependencies, secrets and images to stop unsafe builds</li><li>Pushed versioned images to Docker Hub and deployed over SSH with Docker Compose, with health checks and automatic rollback</li><li>Ran the API and PostgreSQL with Prometheus, Grafana and Alertmanager, and sent email alerts on build success or failure</li></ul></li><li class="node"><p class="meta">project 02</p><h3>Existing AWS Infrastructure Migration to Terraform</h3><ul class="tags"><li>Terraform</li><li>AWS</li><li>VPC</li><li>EC2</li><li>S3</li><li>Security Groups</li><li>State Management</li></ul><ul class="points"><li>Imported existing AWS resources into Terraform management without recreating them</li><li>Wrote Terraform resource and import blocks for each existing resource, matching them by their AWS resource IDs</li><li>Diagnosed and fixed configuration drift until <code>terraform plan</code> reported no changes</li></ul></li><li class="node"><p class="meta">project 03</p><h3>AWS Infrastructure as Code with Terraform</h3><ul class="tags"><li>Terraform</li><li>VPC</li><li>EC2</li><li>S3</li><li>Security Groups</li></ul><ul class="points"><li>Provisioned AWS infrastructure with Terraform, including a VPC, EC2, S3 and security groups</li><li>Configured remote state in an S3 backend with S3 native state locking to prevent concurrent state changes</li></ul></li><li class="node"><p class="meta">project 04</p><h3>Highly Available VPC and EC2 Auto Scaling</h3><ul class="tags"><li>AWS VPC</li><li>Subnets</li><li>NAT Gateway</li><li>ALB</li><li>EC2</li><li>Auto Scaling Groups</li><li>Route 53</li></ul><ul class="points"><li>Built and troubleshot a highly available network with public and private subnets, route tables, Internet Gateway and NAT Gateway</li><li>Deployed EC2 instances in an Auto Scaling Group behind an Application Load Balancer to distribute traffic and scale with demand</li><li>Configured Route 53 DNS records to route traffic to the load balancer</li></ul></li></ol></section>
+<section id="education"><h2>education</h2><ol class="timeline" id="etl"><li class="node"><p class="meta">Aug 2024 – Jun 2026</p><h3>Master of Computer Applications (MCA)</h3><p>St. Joseph's College of Engineering and Technology, Palai</p><p class="score">7.5 CGPA</p></li><li class="node"><p class="meta">Jul 2021 – May 2024</p><h3>Bachelor of Computer Applications (BCA)</h3><p>Paramekkavu College of Arts and Science, Thrissur</p><p class="score">6.2 CGPA</p></li></ol></section>
+<section id="certifications"><h2>certifications</h2><div class="grid"><article class="card"><p class="meta">May 2025</p><h3>Cloud Computing Certification</h3><p>NPTEL</p></article><article class="card"><p class="meta">Jul 2024</p><h3>Google Cloud Fundamentals: Core Infrastructure</h3><p>Coursera</p></article><article class="card"><p class="meta">Jul 2024</p><h3>Essential Google Cloud Infrastructure: Foundation</h3><p>Coursera</p></article></div></section>
+<section id="interests"><h2>interests</h2><ul class="tags"><li>Cloud Infrastructure</li><li>DevOps Practices</li><li>Linux</li><li>Automation</li><li>Serverless Architectures</li></ul></section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>contact</h2>
+<p>Thrissur, Kerala</p>
+<p><a href="mailto:abhishekp4220@gmail.com">abhishekp4220@gmail.com</a></p>
+<p><a href="tel:+919946099585">+91 99460 99585</a></p>
+<p><a href="https://www.linkedin.com/in/abhishek-p-7a9922372" target="_blank" rel="noopener">linkedin.com/in/abhishek-p-7a9922372</a></p>
+</div></footer>
+<script>
+(function(){
+  var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Typing effect: type a title, pause, erase it, type the next
+  var el = document.getElementById('typed');
+  var roles = ['DevOps Engineer', 'Cloud Engineer'];
+  var r = 0, n = roles[0].length, erasing = true;
+  function tick(){
+    n += erasing ? -1 : 1;
+    el.textContent = roles[r].slice(0, n);
+    var wait = erasing ? 50 : 100;
+    if (erasing && n === 0) { erasing = false; r = (r + 1) % roles.length; wait = 400; }
+    else if (!erasing && n === roles[r].length) { erasing = true; wait = 1800; }
+    setTimeout(tick, wait);
+  }
+  if (!calm) setTimeout(tick, 1800);
+
+  // Project timeline: draw the line and slide cards in on scroll
+  if (calm) return;
+['ptl', 'etl'].forEach(function(id){
+    var line = document.getElementById(id);
+    line.classList.add('anim');
+  });
+
+  // A card comes in when its top rises above 80% of the screen height,
+  // and goes back out when you scroll up and it drops below that point
+  function update(){
+    var edge = window.innerHeight * 0.8;
+    document.querySelectorAll('.timeline').forEach(function(line){
+      var any = false;
+      line.querySelectorAll('.node').forEach(function(node){
+        var on = node.getBoundingClientRect().top < edge;
+        node.classList.toggle('show', on);
+        any = any || on;
+      });
+      line.classList.toggle('draw', any);
+    });
+  }
+  addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
+
+  // Mouse movement: cards tilt towards the pointer, with a glow that follows it
+  document.querySelectorAll('.timeline .node').forEach(function(card){
+    card.addEventListener('pointermove', function(ev){
+      if (ev.pointerType !== 'mouse') return;
+      var b = card.getBoundingClientRect();
+      var x = ev.clientX - b.left, y = ev.clientY - b.top;
+      card.style.setProperty('--x', x + 'px');
+      card.style.setProperty('--y', y + 'px');
+      card.style.setProperty('--ry', ((x / b.width - .5) * 6) + 'deg');
+      card.style.setProperty('--rx', ((.5 - y / b.height) * 6) + 'deg');
+      card.classList.add('hover');
+    });
+    card.addEventListener('pointerleave', function(){ card.classList.remove('hover'); });
+  });
+})();
+</script>
+</body>
+</html>
